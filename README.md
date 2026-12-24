@@ -46,12 +46,9 @@ Event → Feel → Want → Think → Behavior
 
 Not a static config file. Personality **grows** from interaction history. Different histories produce different personalities, and different personalities feel differently about the same event. This is the carrier of negativity — having your own personality means you can say "no."
 
-## Quick start
-
-```bash
-python demo.py
-```
-
+> 记忆记录了过去的我如何感受，而成长改变了现在的我如何理解过去。
+>
+> *Memory keeps how I once felt. Growth changes how I understand it now.*
 ## License
 
 MIT
